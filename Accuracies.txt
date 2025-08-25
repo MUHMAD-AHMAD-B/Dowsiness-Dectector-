@@ -1,0 +1,15 @@
+ accuracy: 0.9524 - val_accuracy:  0.9309
+accuracy: 0.9776  - val_accuracy: 0.9416
+accuracy: 0.9814 - val_accuracy: 0.9103
+accuracy: 0.9842 - val_accuracy: 0.9275
+ accuracy: 0.9863 -  val_accuracy: 0.9056
+ accuracy: 0.9879 -  val_accuracy: 0.9600
+ accuracy: 0.9876 -  val_accuracy: 0.9359
+ accuracy: 0.9897 -  val_accuracy: 0.9241
+ accuracy: 0.9900 - - val_accuracy: 0.9281
+ accuracy: 0.9907 - val_accuracy: 0.9350
+ accuracy: 0.9911 -val_accuracy: 0.9369
+ accuracy: 0.9918 -  val_accuracy: 0.9287
+accuracy: 0.9922 -  val_accuracy: 0.9319
+accuracy: 0.9927 -  val_accuracy: 0.9244
+accuracy: 0.9926 -  val_accuracy: 0.9381
